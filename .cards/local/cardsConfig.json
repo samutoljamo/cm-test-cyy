@@ -3,6 +3,7 @@
     "cardKeyPrefix": "cyy",
     "name": "Cycley",
     "description": "",
+    "version": "1.0.0",
     "modules": [
         {
             "name": "cyx",
