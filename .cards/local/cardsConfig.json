@@ -1,0 +1,19 @@
+{
+    "schemaVersion": 5,
+    "cardKeyPrefix": "cyy",
+    "name": "Cycley",
+    "description": "",
+    "modules": [
+        {
+            "name": "cyx",
+            "location": "https://github.com/samutoljamo/cm-test-cyx",
+            "private": false,
+            "version": "^1.0.0"
+        }
+    ],
+    "hubs": [
+        {
+            "location": "https://raw.githubusercontent.com/CyberismoCom/cyberismo/main/tools/assets/src/hub/"
+        }
+    ]
+}
